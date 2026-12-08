@@ -70,6 +70,7 @@ jobs:
         with:
           name: myjobmag-sa-output-${{ github.run_number }}
           path: |
+            jobs.csv
             jobsnamibia_processed.xlsx
             jobsnamibia_processed.csv
           if-no-files-found: warn
